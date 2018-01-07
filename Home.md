@@ -26,5 +26,5 @@
 1. CDN (not enough)
 1. 概念设计、逻辑设计、物理设计
 1. 异地容灾、异地多活
-1. Code analysis: codecov, IDEA built-in, …
+1. Code analysis: codecov, findbugs, IDEA built-in, …
 1. Code coverage: Coco/imagix/bullseye (or alike)

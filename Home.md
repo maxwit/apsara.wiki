@@ -16,12 +16,13 @@
 1. 小程序
 1. iOS
 1. Android
-1. iOS/Android: UT?
+1. App UT
 1. H5: React, Vue, React Native
+1. H5 UT
 1. Spring boot admin
 1. Log Collection: kafka, ELK, EFK
 1. RocketMQ vs. RabbitMQ?
-1. MockMVC
+1. Service UT: MockMVC
 1. CDN (not enough)
 1. 概念设计、逻辑设计、物理设计
 1. 异地容灾、异地多活

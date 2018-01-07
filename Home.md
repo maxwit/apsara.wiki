@@ -19,7 +19,7 @@
 1. iOS/Android: UT?
 1. H5: React, Vue, React Native
 1. Spring boot admin
-1. Log and Kafka: Collection, Multiple log files
+1. Log Collection: kafka, ELK, EFK
 1. RocketMQ vs. RabbitMQ?
 1. MockMVC
 1. CDN (not enough)

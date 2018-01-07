@@ -3,7 +3,7 @@
 1. OpenStack (or Vagrant?)
 1. Docker
 1. Kubernetes
-1. [Spring Cloud](https://developers.redhat.com/blog/wp-content/uploads/2016/12/spring-cloud-and-kubernetes-mixed-page-1.png)
+1. Spring Cloud
 1. Dingding Talk (OpenAPI)
 1. DB/Cache/MQ monitoring and analysis ?
 1. MySQL: ProxySQL/TDDL/tair/sharding-jdbc

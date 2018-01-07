@@ -1,7 +1,9 @@
 1. Gitlab + Confluence + Jenkins (Gitlab CI) + Nexus + LDAP
    * PRD splited to Gitlab wiki?
 1. OpenStack (or Vagrant?)
-1. Docker + Kubernetes
+1. Docker
+1. Kubernetes
+1. Spring cloud
 1. Dingding Talk (OpenAPI)
 1. DB/Cache/MQ monitoring and analysis ?
 1. MySQL: ProxySQL/TDDL/tair/sharding-jdbc
@@ -16,7 +18,6 @@
 1. Android
 1. H5: React, Vue, React Native
 1. Spring boot admin
-1. Spring cloud
 1. Log and Kafka: Collection, Multiple log files
 1. RocketMQ vs. RabbitMQ?
 1. MockMVC

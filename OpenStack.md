@@ -1,1 +1,1 @@
-OpenStack >>
+https://wiki.openstack.org/wiki/OpenStackAnsible

@@ -1,0 +1,1 @@
+https://docs.openstack.org/project-deploy-guide/openstack-ansible/pike/

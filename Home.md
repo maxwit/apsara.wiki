@@ -1,4 +1,4 @@
-1. Gitlab + Confluence + Jenkins (Gitlab CI) + LDAP + Nexus
+1. Gitlab + Confluence + Jenkins (Gitlab CI) + Nexus + LDAP
    * PRD splited to Gitlab wiki?
 1. OpenStack (or Vagrant?)
 1. Docker + Kubernetes

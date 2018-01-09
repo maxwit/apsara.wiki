@@ -1,3 +1,4 @@
+# Topics
 1. Gitlab + Confluence + Jenkins (Gitlab CI) + Nexus + LDAP
    * PRD splited to Gitlab wiki?
 1. canary
@@ -29,3 +30,7 @@
 1. 异地容灾、异地多活
 1. Code analysis: codecov, findbugs, IDEA built-in, …
 1. Code coverage: Coco/imagix/bullseye (or alike)
+
+# Apsara项目的Code/Issues/Projects/Wiki使用规范初稿（兼Github使用规范探索）
+1. Code结构：每个主题对应一个项目/子目录
+1. 知识点文档统一放到Wiki。不要放到Code repo中

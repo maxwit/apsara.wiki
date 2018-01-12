@@ -1,5 +1,5 @@
 ## Topics
-1. Gitlab/Github/Bitbuckit
+1. Gitlab/Github/Bitbucket
 1. Confluence
    * PRD splited （to Gitlab wiki）?
    * status自动跟新？

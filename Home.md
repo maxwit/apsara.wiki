@@ -2,7 +2,7 @@
 1. Gitlab/Github/Bitbucket
 1. Confluence
    * PRD splited （to Gitlab wiki）?
-   * status自动跟新？
+   * status自动更新？
 1. CI (Jenkins/Gitlab CI/Bamboo)
    * macOS/Windows系统支持
    * 集群（多节点）支持

@@ -10,6 +10,7 @@
    * pipline
 1. Nexus
 1. LDAP
+1. LSB
 1. canary
 1. OpenStack (or Vagrant?)
 1. Docker

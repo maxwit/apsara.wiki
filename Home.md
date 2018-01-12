@@ -1,7 +1,15 @@
 ## Topics
-1. Gitlab + Confluence + Jenkins (Gitlab CI) + Nexus + LDAP
-   * PRD splited to Gitlab wiki?
-   * CI (Jenkins/Gitlab CI/Bamboo)多节点支持
+1. Gitlab/Github/Bitbuckit
+1. Confluence
+   * PRD splited （to Gitlab wiki）?
+   * status自动跟新？
+1. CI (Jenkins/Gitlab CI/Bamboo)
+   * macOS/Windows系统支持
+   * 集群（多节点）支持
+   * 调度
+   * pipline
+1. Nexus
+1. LDAP
 1. canary
 1. OpenStack (or Vagrant?)
 1. Docker
